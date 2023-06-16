@@ -1,4 +1,4 @@
-Colaboradores:
+**Colaboradores:**
 
 Cauã Henrique Correa Araújo. Link: https://github.com/cauahenriquearaujo
 
